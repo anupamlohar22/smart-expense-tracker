@@ -14,6 +14,7 @@ app.add_middleware(
     "http://localhost:5173",
     "https://smart-expense-tracker-three-murex.vercel.app",
     "https://smart-expense-tracker-mos4lfdva-anupam-lohar-s-projects.vercel.app",
+    "https://smart-expense-tracker-by-anupam.vercel.app",
 ],
     allow_credentials=True,
     allow_methods=["*"],
