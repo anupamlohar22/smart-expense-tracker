@@ -76,7 +76,7 @@ function Login({
           </h1>
 
           <p className="text-slate-500 mt-2">
-            Welcome back 👋
+            Made by Anupam
           </p>
         </div>
 
