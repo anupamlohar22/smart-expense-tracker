@@ -2,7 +2,7 @@
 
 Smart Expense Tracker is a full-stack application for managing personal income and expenses. It provides authentication, expense tracking, and visual summaries of financial activity.
 
-**Live application:** https://smart-expense-tracker-three-murex.vercel.app
+**Live application:** (https://smart-expense-tracker-by-anupam.vercel.app/)
 
 ## Features
 
